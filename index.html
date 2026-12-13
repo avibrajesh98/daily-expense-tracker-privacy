@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Expense Tracker privacy policy</title>
+<meta name="claude:search" content="Privacy policy for the Daily Expense Tracker app, with a full section on how the optional bank SMS reading works. Readers see a short summary, a diagram of where messages go, and detailed sections on permissions, storage and deletion. Styled like a clean medicine-box label in white, emerald and pink.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#111,#eef5f1);--muted:light-dark(#4a4f4c,#a9b8b0);--em:#00a86b;--emInk:light-dark(#00774c,#4fd79f);--pink:light-dark(#ffd6e0,#3a1d26);--pinkInk:light-dark(#111,#ffe3ea);--line:light-dark(#e3e6e4,#1d3329)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+a{color:var(--emInk)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{background:var(--em);color:#fff}
+header .wrap{padding-block:44px 36px}
+h1{font-weight:800;font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 12px;letter-spacing:-.01em}
+header p{margin:0;max-width:62ch;font-size:17px;opacity:.95}
+.meta{margin-top:18px;font-size:14px;opacity:.9}
+nav{border-bottom:1px solid var(--line);background:var(--bg)}
+nav .scroll{display:flex;gap:22px;padding:12px 20px;max-width:1000px;margin:0 auto;white-space:nowrap;font-size:15px}
+nav a{text-decoration:none;color:var(--ink);font-weight:600}
+nav a:hover{color:var(--emInk)}
+@media(min-width:900px){nav{position:sticky;top:0;z-index:2}}
+.scroll{overflow-x:auto}.scroll a{flex:none}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:0;border:2px solid var(--ink);margin:36px 0 0}
+.short div{padding:18px 18px 20px;border-right:2px solid var(--ink);border-bottom:2px solid var(--ink);margin:0 -2px -2px 0}
+.short b{display:block;font-size:19px;font-weight:800;line-height:1.2;margin-bottom:6px}
+.short span{color:var(--muted);font-size:15px}
+.flow{background:var(--pink);color:var(--pinkInk);margin:40px 0 0;padding:26px 22px 22px}
+.flow h2{margin-top:0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px;margin:18px 0 14px;counter-reset:s}
+.steps div{background:var(--bg);color:var(--ink);padding:14px 14px 16px;border:2px solid var(--ink)}
+.steps b{display:block;font-weight:800;margin-bottom:4px}
+.steps div.no{border-style:dashed;color:var(--muted)}
+.steps div.no b{text-decoration:line-through;text-decoration-thickness:2px}
+.flow p{margin:0;font-size:15px}
+main{padding-bottom:56px}
+section{padding-top:36px}
+h2{font-weight:800;font-size:27px;line-height:1.15;margin:0 0 12px}
+h3{font-size:18px;font-weight:800;margin:22px 0 6px}
+p,li{max-width:70ch}
+ul{padding-left:1.2em}li{margin:4px 0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)}
+th{font-weight:800;border-bottom:2px solid var(--ink)}
+td:first-child{font-weight:600;white-space:nowrap}
+.note{border-left:6px solid var(--em);padding:10px 14px;background:light-dark(#effaf5,#0a2219)}
+footer{border-top:2px solid var(--ink);padding:22px 0 40px;font-size:14px;color:var(--muted)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--muted)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Your money records never leave your phone</h1>
+    <p>Privacy policy for Daily Expense Tracker, including the optional feature that reads bank SMS to track spending. The app has no internet access, no account and no servers, so we cannot see, collect or share your data.</p>
+    <div class="meta">Effective 13 December 2026 · Developer: Avinash Tripathi · Contact: <a href="mailto:avibrajesh98@gmail.com">avibrajesh98@gmail.com</a></div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#sms">Bank SMS</a>
+  <a href="#data">What is stored</a>
+  <a href="#permissions">Permissions</a>
+  <a href="#sharing">Sharing</a>
+  <a href="#control">Your choices</a>
+  <a href="#security">Security</a>
+  <a href="#children">Children</a>
+  <a href="#changes">Changes</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+  <div class="short" aria-label="In short">
+    <div><b>No internet</b><span>The Android app does not have the internet permission. Nothing is uploaded.</span></div>
+    <div><b>No account</b><span>No sign-up, email or phone number is asked for.</span></div>
+    <div><b>No tracking</b><span>No analytics, advertising or crash-reporting services.</span></div>
+    <div><b>SMS is optional</b><span>Off until you turn it on. Only bank messages are read.</span></div>
+  </div>
+
+  <div class="flow" id="sms">
+    <h2>Bank SMS reading: what happens to a message</h2>
+    <div class="steps">
+      <div><b>1 · Bank sends SMS</b>Your bank or wallet texts you, as it always does.</div>
+      <div><b>2 · Sender is checked</b>Only senders such as HDFCBK, SBIINB or KOTAKB are kept. Anything else is ignored.</div>
+      <div><b>3 · Read on the phone</b>The amount, date, shop and card digits are picked out on the device.</div>
+      <div><b>4 · You review it</b>It waits in “To review”. Nothing is added until you tap Add.</div>
+      <div class="no"><b>Sent anywhere</b>Never. The app cannot connect to the internet.</div>
+    </div>
+    <p>Android only. Apple does not let apps read SMS, so on iPhone you can paste a message into the app instead.</p>
+  </div>
+
+  <section>
+    <h2>Bank SMS in detail</h2>
+    <h3>It is off until you turn it on</h3>
+    <p>Automatic SMS reading starts switched off. When you turn it on in More → Add from bank SMS, the app first explains what it reads, then Android asks you to allow the SMS permissions (<code>RECEIVE_SMS</code> and <code>READ_SMS</code>). If you refuse, nothing is read and you can still paste messages by hand.</p>
+
+    <h3>What is read</h3>
+    <ul>
+      <li><strong>Only messages from bank and wallet senders.</strong> The app recognises them by the sender name (for example VM-HDFCBK or AX-SBIINB). Messages from people, phone numbers and other businesses are skipped the moment they arrive and are never stored.</li>
+      <li><strong>Only completed transactions.</strong> One-time passwords (OTPs), offers, payment reminders, failed or declined payments are skipped.</li>
+      <li><strong>From these messages:</strong> the sender name, the message text, when it arrived, and what the app works out from it — amount, money in or out, date, shop or payee, the last digits of the account or card, and the balance if the message states one.</li>
+      <li><strong>Past messages, only if you ask.</strong> Right after connecting, the app offers to look back over bank messages from the last 30 days. It reads nothing older, and nothing at all if you choose “Not now”.</li>
+    </ul>
+
+    <h3>Why it is read</h3>
+    <p>For one purpose: to suggest expense and income entries so you don’t have to type them. The message text is not used for advertising, profiling, credit scoring or anything else.</p>
+
+    <h3>Where it is kept</h3>
+    <ul>
+      <li>A newly arrived bank message is held briefly in the app’s private storage on your phone until you next open the app.</li>
+      <li>The app then keeps the message and the details it read in its database on your phone, so it can show it in “To review” and recognise the same message if it arrives again. It stays there after you add or ignore it, until you delete stored messages or uninstall the app.</li>
+      <li>No other app can read the app’s private storage.</li>
+    </ul>
+
+    <h3>Notifications</h3>
+    <p>When a bank message arrives the app shows a notification such as “₹250 spent · From KOTAKB. Tap to review.” This appears on your phone only, like any notification, and you can turn notifications off in your phone’s settings.</p>
+
+    <h3>Turning it off and deleting messages</h3>
+    <p>Switch it off in More → Add from bank SMS. Reading stops at once. You can also remove the SMS permission in your phone’s settings (Settings → Apps → Daily Expense Tracker → Permissions).</p>
+    <p>To remove what has been read, tap <strong>Delete stored bank messages</strong> on the same screen. Every stored bank message is erased from the phone, including any still waiting for review; transactions you already added stay in your records. Uninstalling the app also deletes every stored message.</p>
+  </section>
+
+  <section id="data">
+    <h2>What the app stores, all on your phone</h2>
+    <table class="stack">
+      <thead><tr><th>Data</th><th>What it is</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Your records</td><td>Profiles, accounts and balances, transactions, categories, budgets, goals, people you lend to or split with, invoices, notes and tags</td><td>App database on the phone</td></tr>
+        <tr><td>Bank messages</td><td>Bank SMS read automatically, and what was found in them (see above)</td><td>App database on the phone</td></tr>
+        <tr><td>Photos</td><td>Receipt and warranty photos you attach</td><td>App’s private folder on the phone</td></tr>
+        <tr><td>Settings</td><td>Language, theme, app lock, reminders, which banks are switched on</td><td>App database on the phone</td></tr>
+        <tr><td>App lock</td><td>Your PIN, stored only as a one-way hash</td><td>App database on the phone</td></tr>
+      </tbody>
+    </table>
+    <p>We, the developer, receive none of this. There is no copy on any server.</p>
+  </section>
+
+  <section id="permissions">
+    <h2>Permissions and why they are asked for</h2>
+    <table class="stack">
+      <thead><tr><th>Permission</th><th>Used for</th><th>When asked</th></tr></thead>
+      <tbody>
+        <tr><td>SMS (receive, read)</td><td>Reading bank messages to suggest transactions, as described above</td><td>Only when you turn on bank SMS reading</td></tr>
+        <tr><td>Microphone, speech</td><td>Adding a transaction by voice</td><td>When you first tap Speak</td></tr>
+        <tr><td>Camera, photos</td><td>Photographing or choosing a receipt; its text is read on the phone</td><td>When you scan or attach a receipt</td></tr>
+        <tr><td>Fingerprint / Face ID</td><td>Unlocking the app; handled by your phone, the app never sees your fingerprint or face</td><td>When you turn on app lock</td></tr>
+        <tr><td>Notifications</td><td>Bill and budget reminders, bank SMS to review</td><td>When you turn on reminders or bank SMS</td></tr>
+      </tbody>
+    </table>
+    <p class="note"><strong>Voice:</strong> the app asks your phone to recognise speech on the device. If offline speech is not set up, you may choose “Use online speech this time”; for that recording your phone’s own speech service (Google on Android, Apple on iPhone) processes the audio under its own privacy policy. The app itself never sends audio anywhere.</p>
+  </section>
+
+  <section id="sharing">
+    <h2>Sharing: none</h2>
+    <p>We do not sell, rent, share or transfer your data, including SMS data, to anyone. No third-party SDKs for analytics, advertising or tracking are included. Receipt text recognition uses a model built into the app and runs offline.</p>
+    <p>Data leaves the app only when you do it yourself: exporting to Excel, PDF or CSV, sharing a statement, or saving a backup file. You choose where those files go, and once shared they are covered by the privacy terms of wherever you send them.</p>
+  </section>
+
+  <section id="control">
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>Stop bank SMS reading</strong> at any time from More → Add from bank SMS, or switch off individual banks there.</li>
+      <li><strong>Delete stored bank messages</strong> from the same screen with one tap.</li>
+      <li><strong>Edit or delete</strong> any transaction, account or profile in the app. Deleting a profile deletes everything in it.</li>
+      <li><strong>Delete everything</strong> by uninstalling the app or clearing its storage in your phone’s settings.</li>
+      <li><strong>Keep a copy</strong> with an encrypted backup file, or export your records.</li>
+    </ul>
+    <p>Because we hold no data about you, we have nothing to give you, correct or delete on request; all of it is on your phone, under your control.</p>
+  </section>
+
+  <section id="security">
+    <h2>Security</h2>
+    <ul>
+      <li>Data sits in the app’s private storage, which other apps cannot open.</li>
+      <li>Optional app lock with a PIN, fingerprint or Face ID, and an option to hide the app from screenshots and the recent-apps screen.</li>
+      <li>Backup files are encrypted with a password you choose (AES-256-GCM).</li>
+      <li>Anyone who can unlock your phone and the app can see your records, so keep your phone locked.</li>
+    </ul>
+  </section>
+
+  <section id="children">
+    <h2>Children</h2>
+    <p>The app is not directed at children under 13 and does not knowingly collect any information from them; it collects no personal information from anyone.</p>
+  </section>
+
+  <section id="changes">
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date. If a change affects how SMS is used, the app will ask you again before reading any messages.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:avibrajesh98@gmail.com">avibrajesh98@gmail.com</a>. Developer: Avinash Tripathi.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">Daily Expense Tracker · Privacy policy · Effective 13 December 2026</div></footer>
+</body>
+</html>
